@@ -26,7 +26,7 @@ RUN npm run build -- --configuration production
 
 
 # Stage 2: Tomcat 9 with JDK 11
-FROM tomcat:9.0-jdk11-temurin
+FROM tomcat:10.1-jdk11-temurin
 
 RUN rm -rf /usr/local/tomcat/webapps/*
 
